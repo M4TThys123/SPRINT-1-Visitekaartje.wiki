@@ -1,4 +1,3 @@
-#Ontwerp fase
 Na de analyse fase ben ik begonnen met het schetsen van mijn idee.
 Ik heb veel tekeningen geschets wat bij mij past, denk aan hobby's, werk, muziekstijl, character eigenschappen, etc.
 
